@@ -2,14 +2,14 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>House of the Beauharnais</title>
     <link rel="icon" href="../imgs/logo.png" type="png"/>
     <link rel="stylesheet" href="../files/css_main.css">
     <link rel="stylesheet" href="../files/css_wiki-home.css">
 </head>
 <body>
-  
+
    <header id="header">
         <div class="header-content">
             <div class="logo-section">
@@ -18,10 +18,10 @@
             </div>
             <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
             <nav id="nav">
-                <button class="nav-link" onclick="window.location='../index.html'">Accueil</button>
-                <button class="nav-link" onclick="window.location='../family.html'">Famille</button>
-                <button class="nav-link" onclick="window.location='../cabinet.html'">Cabinet</button>
+                <button class="nav-link" onclick="window.location='../index.html'; showPage('accueil')">Accueil</button>
                 <button class="nav-link active" onclick="window.location=''">Wiki</button>
+                <button class="nav-link" onclick="window.location='../family.html'">Famille</button>
+                <button class="nav-link" onclick="window.location='../members.html'">Membres Notables</button>
                 <button class="nav-link" onclick="window.location='../links.html'">Liens</button>
             </nav>
         </div>
@@ -29,49 +29,41 @@
 
 <div class="container">
 <!-- Page Wiki -->
-        <div id="wiki" class="page active">
+        <div id="wiki" class="page">
             <div class="card">
                 <h2>Wiki - Encyclopédie Familiale</h2>
-                
+
                 <h3>Histoire</h3>
                 <p>La Maison Beauharnais trouve ses origines dans la noblesse française. Au fil des siècles, elle a joué un rôle important dans l'histoire de France, particulièrement durant l'Empire napoléonien.</p>
-                
+
                 <h3>Héraldique</h3>
                 <p>Le blason de la Maison Beauharnais représente les valeurs et l'histoire de cette illustre famille. Ses couleurs et symboles témoignent de la richesse de son patrimoine.</p>
 
+                <h3>Personnalités Historiques</h3>
+                <p>Parmi les figures les plus célèbres de la Maison, on compte l'Impératrice Joséphine, première épouse de Napoléon Bonaparte, ainsi que son fils Eugène de Beauharnais, vice-roi d'Italie.</p>
+
                 <h3>Patrimoine</h3>
                 <p>La Maison Beauharnais a laissé un héritage culturel et architectural significatif, avec plusieurs demeures et monuments associés à son histoire.</p>
-
-                <h3>Personnalités Historiques</h3>
-                <p>Parmi les figures les plus célèbres de la Maison, on compte l'Impératrice Joséphine, première épouse de Napoléon Bonaparte, ainsi que son fils Eugène de Beauharnais, vice-roi d'Italie.
-                <p style="margin-top: 1rem;">Si dessous, vous pouvez retrouver les nobles notables de la Famille.</p>
-                <h4 style="margin-top: 1rem;">Cabinet :</h4>
-                <p style="margin-top: 0.1rem;">• Prince, <a class="liens" href="etienne">Etienne De Beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Intendant, <a class="liens" href="redy">Redy De beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Capitaine de la Garde, <a class="liens" href="blueyes">Blue De Beauharnais</a></p>
-
-                <h4 style="margin-top: 1rem;">Noblesse :</h4>
-
-                <h5 style="margin-top: 0.7rem;">Ducs :</h5>
-                <p style="margin-top: 0.1rem;">• Duc de Navarres, <a class="liens" href="redy">Redy De beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Duc de Tasher, <a class="liens" href="ninja">Ninja De beauharnais</a></p>
-
-                <h5 style="margin-top: 0.7rem;">Comptes :</h5>
-                <p style="margin-top: 0.1rem;">• Compte de Tascher, <a class="liens" href="c/sossola">Lee De Beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Compte de Dijon, <a class="liens" href="c/mimile">Emile De Beauharnais</a></p> <!--Mimile-->
-                <p style="margin-top: 0.3rem;">• Compte, <a class="liens" href="blueyes">Blue De Beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Compte, <a class="liens" href="c/kayz">Kays De Beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Compte, <a class="liens" href="c/labarof">Marco De Beauharnais</a></p> <!--Labarof-->
-
-                <h5 style="margin-top: 0.7rem;">Barons :</h5>
-                <p style="margin-top: 0.1rem;">• Baron, <a class="liens" href="c/bastien">Bastien De Beauharnais</a></p>
-                <p style="margin-top: 0.3rem;">• Baron, <a class="liens" href="c/trooper">Trooper De Beauharnais</a></p>
-
-                <h4 style="margin-top: 1rem;">Liste Complète :</h4>
-                <p style="margin-top: 0.1rem;">Vous pouvez retrouver la liste complète de nos membres à <a class="liens" href="nobles">ce liens</a>.</p>
-
             </div>
         </div>
+</div>
+
+<div id="b-container">
+	<div id="buttons">
+
+		<div id="b5" class="b-style">
+			<a href="etienne" id="button5">Prince Etienne De Beauharnais</a>
+		</div>
+
+		<div id="b4" class="b-style">
+			<a href="redy" id="button4">Duc Redy De beauharnais</a>
+		</div>
+
+		<div id="b3" class="b-style">
+			<a href="blueyes" id="button3">Compte Blue De Beauharnais</a>
+		</div>
+
+	</div>
 </div>
 
 <footer>
@@ -91,7 +83,97 @@
         </div>
     </footer>
 
-<script type="text/javascript" src="../files/js_wiki.js"></script>
+    <script>
+        const links = {};
+        let lastScrollTop = 0;
+        const header = document.getElementById('header');
 
-</body> 
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.classList.add('hidden');
+            } else {
+                header.classList.remove('hidden');
+            }
+
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            const buttons = document.querySelectorAll('.nav-link');
+
+            pages.forEach(page => page.classList.remove('active'));
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(pageId).classList.add('active');
+
+            buttons.forEach(btn => {
+                if (btn.textContent.toLowerCase().includes(pageId) ||
+                    (pageId === 'wiki' && btn.textContent === 'Wiki')) {
+                    btn.classList.add('active');
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            const nav = document.getElementById('nav');
+            if (window.innerWidth <= 768) {
+                nav.classList.remove('open');
+            }
+        }
+
+        function toggleMenu() {
+            const nav = document.getElementById('nav');
+            nav.classList.toggle('open');
+        }
+
+        function openLink(platform) {
+            const linkInput = document.getElementById(platform + '-link');
+
+            if (links[platform]) {
+                window.open(links[platform], '_blank');
+            } else {
+                if (linkInput.style.display === 'none' || linkInput.style.display === '') {
+                    linkInput.style.display = 'block';
+                    linkInput.focus();
+                    linkInput.onblur = function() {
+                        if (this.value) {
+                            links[platform] = this.value;
+                            alert('Lien enregistré ! Cliquez à nouveau pour l\'ouvrir.');
+                        }
+                        setTimeout(() => {
+                            this.style.display = 'none';
+                        }, 100);
+                    };
+                    linkInput.onkeypress = function(e) {
+                        if (e.key === 'Enter') {
+                            if (this.value) {
+                                links[platform] = this.value;
+                                alert('Lien enregistré ! Cliquez à nouveau pour l\'ouvrir.');
+                            }
+                            this.style.display = 'none';
+                        }
+                    };
+                }
+            }
+        }
+
+        function openFooterLink(platform) {
+            if (links[platform]) {
+                window.open(links[platform], '_blank');
+            } else {
+                alert('Veuillez d\'abord configurer le lien Discord dans la page Liens.');
+            }
+        }
+
+        window.addEventListener('resize', () => {
+            const nav = document.getElementById('nav');
+            if (window.innerWidth > 768) {
+                nav.classList.remove('open');
+            }
+        });
+    </script>
+</body>
 </html>
