@@ -1,0 +1,41 @@
+<div class="container">
+    <!-- Page Wiki -->
+    <div id="wiki" class="page active">
+        <div class="card">
+            <div style="display: flex; align-items: flex-start; gap: 0.5rem;border-bottom: 2px solid #a8d5a8;margin-bottom: 1.5rem">
+                <h2 style="flex: 0 0 auto;border-bottom: none;margin-bottom:0px">Nova De Beauharnais</h2>
+                <img src="/imgs/logos/Chevalier.png" alt="Chevalier" style="height: auto; width: 3rem; margin-top: 0.5rem;" (click)="modal.openFrom($event)">
+            </div>
+            <p><em>Chevalier</em>
+            <br>
+            <br>Il est aussi connu sous le nom de gaby.
+
+            <h3>Biographie</h3>
+            <p>Aenean non sagittis nunc. Ut eget neque ultrices dui pharetra hendrerit eget id dolor. Sed porttitor mauris at velit iaculis ultrices. Vivamus ex leo, rutrum tristique maximus vitae, scelerisque at augue. Ut ipsum neque, blandit vel mauris in, porttitor vulputate lectus. Aliquam ullamcorper ornare nunc vel sodales. Phasellus laoreet, sapien quis efficitur fringilla, magna lorem efficitur sapien, nec auctor ante elit et eros. Vestibulum luctus rhoncus tellus. Vestibulum id finibus erat, at faucibus est. Cras ultrices justo eu elementum iaculis. Nulla pharetra sed velit nec bibendum. Aliquam eleifend lacus at fringilla finibus.</p>
+
+            <h3>Décorations</h3>
+            <p>Ici, vous trouverez toutes les distinctions reçu par Gaby au long de sa carrière sur NW.</p>
+            <br>
+
+            <h4>France</h4>
+
+            <table class="decorations-table">
+                <thead>
+                <tr>
+                    <th>Médailles</th>
+                    <th>Nom</th>
+                    <th>Date</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td class="medal-cell"><img src="/imgs/medals/Borodino-Bronze.png" alt="Médaille" class="medal-icon" (click)="modal.openFrom($event)"></td>
+                    <td>Médaille de la Campagne d'Allemagne, de Bronze</td>
+                    <td>Septembre 2025</td>
+                </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+</div>
