@@ -4,4 +4,4 @@ import { Component } from '@angular/core';
   selector: 'app-wiki-e-benmac-page',
   templateUrl: './benmac.html',
 })
-export class WikiEBenmacPage {}
+export class WikiCBenmacPage {}

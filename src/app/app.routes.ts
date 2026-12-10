@@ -299,9 +299,9 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/wiki/e/achi').then((m) => m.WikiEAchiPage),
   },
   {
-    path: 'wiki/e/benmac',
+    path: 'wiki/c/benmac',
     title: 'House of the Beauharnais',
-    loadComponent: () => import('./pages/wiki/e/benmac').then((m) => m.WikiEBenmacPage),
+    loadComponent: () => import('./pages/wiki/c/benmac').then((m) => m.WikiCBenmacPage),
   },
   {
     path: 'wiki/e/derek',
@@ -309,9 +309,14 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/wiki/e/derek').then((m) => m.WikiEDerekPage),
   },
   {
-    path: 'wiki/e/fido',
+    path: 'wiki/c/fido',
     title: 'Fido | Wiki | House of the Beauharnais',
-    loadComponent: () => import('./pages/wiki/e/fido').then((m) => m.WikiEFidoPage),
+    loadComponent: () => import('./pages/wiki/c/fido').then((m) => m.WikiCFidoPage),
+  },
+  {
+    path: 'wiki/c/dylan',
+    title: 'Fido | Wiki | House of the Beauharnais',
+    loadComponent: () => import('./pages/wiki/c/dylan').then((m) => m.WikiCDylanPage),
   },
   {
     path: 'wiki/e/isco',
