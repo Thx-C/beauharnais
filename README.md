@@ -1,6 +1,6 @@
 # beauharnais
 
-Source code of the beauharnais.fr site, migrated from the original static HTML site to Angular.
+Source code of the beauharnais.fr site, migrated from the original static HTML site to Angular. Now runs solely on Angular.
 
 ## Development
 
