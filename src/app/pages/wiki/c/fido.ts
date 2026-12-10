@@ -5,6 +5,6 @@ import { ImageModal } from '../../../core/image-modal';
   selector: 'app-wiki-e-fido-page',
   templateUrl: './fido.html',
 })
-export class WikiEFidoPage {
+export class WikiCFidoPage {
   protected readonly modal = inject(ImageModal);
 }
